@@ -1,0 +1,16 @@
+displayName: Traefik Bearer Auth
+type: middleware
+
+# Plugin's import path (go.mod's module name + path to the plugin)
+import: github.com/troyliu0105/traefik-bearer-auth
+
+# A brief description of the plugin
+summary: Bearer token authentication middleware for Traefik
+
+# Plugin's documentation URL
+documentation: https://github.com/troy/traefik-bearer-auth
+
+# Test data (optional)
+testData:
+  token: "test-token"
+
